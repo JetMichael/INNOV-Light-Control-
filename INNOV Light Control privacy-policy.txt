@@ -1,0 +1,87 @@
+Privacy Policy for INNOV Light Control
+
+Last Updated: January 2025
+Effective Date: January 2025
+
+1. App Information
+
+App Name: INNOV Light Control
+Developer: Tianjin INNOV Tech Co.
+Support Email: microidea@163.com
+2. Data Collection and Use
+
+INNOV Light Control respects and protects your privacy. This policy explains how we collect, use, and protect your information.
+
+2.1 Information We Collect
+
+Bluetooth Device Information:
+
+Names, MAC addresses, and signal strength of scanned and connected Bluetooth devices
+Device connection status and communication logs
+Lighting control commands and scene configuration data
+App Usage Data:
+
+App settings and preferences (e.g., language selection, scene configurations)
+App crash logs and performance data (for improving app stability)
+Device model and operating system version (for compatibility optimization)
+2.2 Information We Do NOT Collect
+
+Personal identification information (name, address, phone number, etc.)
+Personal data such as contacts, photos, or files
+Payment information or financial data
+3. Purpose of Data Use
+
+The information we collect is used solely for the following purposes:
+
+Core Functionality: Connecting to and controlling INNOV lighting devices
+User Experience Optimization: Saving your lighting scene settings and preferences
+App Improvement: Analyzing crash data to enhance app stability
+Customer Support: Assisting with issues you encounter while using the app
+4. Data Storage and Protection
+
+4.1 Data Storage
+
+All app data is stored locally on your device only
+We do not upload your data to any remote servers
+Scene settings and preferences are saved within the device's sandbox
+4.2 Data Security
+
+Utilizes the secure sandbox mechanism provided by the iOS system
+Bluetooth communications use encrypted transmission
+Temporary log data is regularly cleaned up
+5. Data Sharing and Disclosure
+
+We commit to:
+
+Not selling, trading, or transferring your data to any third parties
+Not sharing data with advertising platforms or data analytics companies
+Disclosing information only when required by law
+6. Permission Usage Explanation
+
+Bluetooth Permission: Used for scanning, connecting to, and controlling INNOV lighting devices. This is the core functionality of the app.
+
+Local Storage Permission: Used for saving your scene settings and app preferences, ensuring your settings are restored on your next use.
+
+7. Your Rights
+
+You have the following rights:
+
+Right to Access: View all data stored by the app
+Right to Deletion: Permanently delete all data by uninstalling the app
+Right to Control: Revoke Bluetooth permissions at any time in your device's system settings
+8. Children's Privacy
+
+Our app is not directed at children under the age of 13, and we do not knowingly collect personal information from children.
+
+9. Policy Updates
+
+We may update this Privacy Policy from time to time. When we do, we will notify you within the app and update the "Last Updated" date.
+
+10. Contact Us
+
+If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us at:
+
+Email: microidea@163.com
+Response Time: We will respond to your inquiry within 3 business days
+
+© 2025 Tianjin INNOV Tech Co., Ltd. All rights reserved.
